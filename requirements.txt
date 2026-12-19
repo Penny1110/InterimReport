@@ -1,0 +1,6 @@
+numpy
+matplotlib
+pillow
+gymnasium
+highway-env==1.12.1
+pennylane
