@@ -20,7 +20,7 @@ planner handle before one decision no longer fits the latency budget?**
 | `table_onboard_fast.py` | prints the fast-rollout table (N = 1 / 10 / 26) |
 | `toy_game.py` | exact (all 3^N profiles) vs approximate (5 rounds of best response) comparison |
 | `game_layer_complexity.py` | the 3^N combinatorial-growth curve |
-| `make_report_figs.py` | regenerates the four report figures in `figures/` (Figure 1–4) |
+| `make_report_figs.py` | regenerates the four report figures (Figure 1–4) |
 
 ### Used only for the slides
 
@@ -38,7 +38,7 @@ python derive_budget.py          # 159.5 ms budget
 python measure_highway_env.py    # high-fidelity rollout timing  -> N* ~ 2.8
 python measure_eval_cost.py      # fast rollout timing          -> N* ~ 26
 python toy_game.py               # exact vs approximate cost
-python make_report_figs.py       # regenerates figures/fig1..fig4
+python make_report_figs.py       # regenerates fig1..fig4
 ```
 
 `measure_highway_env.py` and `plot_nstar_v2.py` need `highway-env`;
